@@ -559,20 +559,20 @@ export default function Home({ onChangePage, onOpenQuoteModal }: HomeProps) {
 
   const features = [
     { title: 'Chennai Safety Net Dealers', desc: 'Over 12 years of professional safety net installation services across Chennai and Tamil Nadu.' },
-    { title: 'Balcony Safety Net Material', desc: 'UV-stabilized, high-density polyethylene (HDPE) and transparent nylon monofilament nets built for tropical weather.' },
+    { title: '100% Original Garware UV-Stabilized Nets', desc: 'Original Garware UV-stabilized HDPE and transparent nylon monofilament nets built for tropical weather.' },
+    { title: 'Rust-Proof SS304 Hooks & Heavy Border Rope', desc: 'Marine-grade rust-proof SS304 stainless steel hooks, anchors, and heavy-duty border ropes for maximum tension.' },
+    { title: '5+ Years Warranty | Same Day Installation', desc: 'Official written 5+ years warranty certificates with fast same-day installation completed in 3 to 5 hours.' },
+    { title: 'Free Site Visit & Quotation in 60 Mins', desc: 'Free site visit & quotation in 60 mins across Chennai with laser measurement and material sample catalogs.' },
     { title: 'Best Mosquito Net Options', desc: 'Premium mosquito screens for windows and doors using Phifer and Saint Gobain fabrics.' },
-    { title: 'Fast Local Installation', desc: 'Same-day site measurement and complete balcony safety net setup within 3 to 5 hours.' },
-    { title: 'Written Warranty Support', desc: 'Official written warranty certificates ranging from 3 to 10 years on all safety nets.' },
     { title: 'Certified Climbing Crew', desc: 'Technicians are trained rope-access climbers wearing safety helmets and harnesses.' },
-    { title: 'Tamil Nadu Regional Hubs', desc: 'Local offices serving Chennai, Coimbatore, Madurai, Trichy, Pondicherry, and Salem.' },
-    { title: 'Free Measurement & Quote', desc: 'No-obligation laser measurement, material catalogs, and transparent quote per square foot.' }
+    { title: 'Tamil Nadu Regional Hubs', desc: 'Local offices serving Chennai, Coimbatore, Madurai, Trichy, Pondicherry, and Salem.' }
   ];
 
   const steps = [
-    { num: '1', title: 'Request Free Visit', desc: 'Call us or request a WhatsApp quote to schedule safety net dealers near you.' },
-    { num: '2', title: 'Laser Measurement', desc: 'Our technician visits with HDPE safety net and mosquito screen samples to measure.' },
-    { num: '3', title: 'Tension Installation', desc: 'Climbing experts anchor marine-grade stainless steel hooks and stretch the nets under high tension.' },
-    { num: '4', title: 'Warranty Handoff', desc: 'Final load testing check (up to 150 kg) and written warranty certificate handoff.' }
+    { num: '1', title: 'Request Free Visit', desc: 'Call us or request a WhatsApp quote for a free site visit & quotation in 60 mins across Chennai.' },
+    { num: '2', title: 'Laser Measurement', desc: 'Our technician visits with 100% Original Garware UV-stabilized net and mosquito screen samples to measure.' },
+    { num: '3', title: 'Tension Installation', desc: 'Climbing experts anchor rust-proof SS304 hooks and heavy border rope under high tension for same-day installation.' },
+    { num: '4', title: 'Warranty Handoff', desc: 'Final load testing check (up to 150 kg) and 5+ years written warranty certificate handoff.' }
   ];
 
   const faqs = [
@@ -637,13 +637,31 @@ export default function Home({ onChangePage, onOpenQuoteModal }: HomeProps) {
           {/* 3. Text paragraphs, buttons & subtexts (mobile: shown after the carousel) */}
           <div className="order-3 lg:col-start-1 lg:row-start-2 w-full text-center lg:text-left space-y-6 max-w-2xl">
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed font-sans">
-              Secure your home with Chennai's trusted safety net dealers. We install premium, UV-resistant balcony safety nets, pigeon safety nets, and rust-proof invisible grills with same-day measurement and a written warranty for homes, apartments, builders, and commercial sites across Tamil Nadu.
+              Secure your home with Chennai's trusted safety net dealers. We install 100% Original Garware UV-stabilized nets with rust-proof SS304 hooks &amp; heavy border rope, backed by a 5+ years warranty and same-day installation across Tamil Nadu.
             </p>
+
+            {/* Key Guarantees */}
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-left max-w-2xl mx-auto lg:mx-0">
+              {[
+                '100% Original Garware UV-Stabilized Nets',
+                'Rust-Proof SS304 Hooks & Heavy Border Rope',
+                'Free Site Visit & Quotation in 60 Mins (Across Chennai)',
+                '5+ Years Warranty | Same Day Installation',
+              ].map((item, idx) => (
+                <li
+                  key={idx}
+                  className="flex items-start gap-2.5 rounded-xl border border-white/15 bg-white/10 px-3.5 py-2.5 text-xs sm:text-sm text-slate-100 font-medium"
+                >
+                  <CheckCircle className="h-4 w-4 text-accent shrink-0 mt-0.5" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
 
             <div className="rounded-2xl border border-white/15 bg-white/10 p-4 text-left max-w-xl mx-auto lg:mx-0">
               <p className="text-[11px] font-mono font-bold uppercase tracking-[0.25em] text-accent">Quick answer</p>
               <p className="mt-2 text-sm text-slate-200 leading-relaxed">
-                If you need a balcony safety net in Chennai, pigeon netting for apartments, or invisible grills that preserve your view, we provide free site inspection, custom sizing, and professional installation with stainless steel anchors.
+                If you need a balcony safety net in Chennai, pigeon netting for apartments, or invisible grills that preserve your view, we provide free site visit &amp; quotation in 60 mins across Chennai, custom sizing, and same-day installation with rust-proof SS304 hooks &amp; heavy border rope.
               </p>
             </div>
 
@@ -706,11 +724,11 @@ export default function Home({ onChangePage, onOpenQuoteModal }: HomeProps) {
               </div>
               <div>
                 <p className="font-display font-black text-2xl sm:text-3xl text-white">100%</p>
-                <p className="text-[10px] sm:text-xs text-slate-400 font-mono font-semibold uppercase tracking-wider">UV treated net</p>
+                <p className="text-[10px] sm:text-xs text-slate-400 font-mono font-semibold uppercase tracking-wider">Original Garware</p>
               </div>
               <div>
-                <p className="font-display font-black text-2xl sm:text-3xl text-white">10-Year</p>
-                <p className="text-[10px] sm:text-xs text-slate-400 font-mono font-semibold uppercase tracking-wider">Warranty Opt.</p>
+                <p className="font-display font-black text-2xl sm:text-3xl text-white">5+ Years</p>
+                <p className="text-[10px] sm:text-xs text-slate-400 font-mono font-semibold uppercase tracking-wider">Written Warranty</p>
               </div>
             </div>
           </div>
@@ -845,11 +863,11 @@ export default function Home({ onChangePage, onOpenQuoteModal }: HomeProps) {
                 Our expert safety net installers will visit your premises anywhere in Chennai or Tamil Nadu. We bring material samples of HDPE nets, transparent Nylon nets, and window mosquito screens to provide a laser-accurate, no-obligation price quote per square foot.
               </p>
               <div className="flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs text-slate-400 font-mono font-semibold">
-                <span className="flex items-center gap-1.5 text-accent">✓ Same-day booking slots</span>
+                <span className="flex items-center gap-1.5 text-accent">✓ Free site visit &amp; quote in 60 mins (Chennai)</span>
                 <span className="hidden sm:inline text-slate-600">•</span>
-                <span className="flex items-center gap-1.5 text-white">✓ Physical net samples demo</span>
+                <span className="flex items-center gap-1.5 text-white">✓ Same day installation</span>
                 <span className="hidden sm:inline text-slate-600">•</span>
-                <span className="flex items-center gap-1.5 text-white">✓ No obligation estimate</span>
+                <span className="flex items-center gap-1.5 text-white">✓ 5+ years warranty</span>
               </div>
             </div>
 

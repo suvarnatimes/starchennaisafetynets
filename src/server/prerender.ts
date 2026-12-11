@@ -41,6 +41,12 @@ export function renderFullHtmlForRoute(reqPath: string, baseTemplate: string): {
       <main style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; color: #cbd5e1;">
         <h2 style="font-size: 28px; color: #ffffff; margin-bottom: 16px;">Balcony & Pigeon Safety Nets Installation in Chennai</h2>
         <p style="font-size: 16px; line-height: 1.6; margin-bottom: 24px;">Star Safety Enterprises delivers industrial-grade Garware UV-stabilized balcony safety nets, pigeon screens, child safety nets, and stainless steel invisible grills across Chennai & Tamil Nadu.</p>
+        <ul style="margin: 0 0 24px 18px; padding: 0; line-height: 1.8; color: #e2e8f0;">
+          <li>100% Original Garware UV-Stabilized Nets</li>
+          <li>Rust-Proof SS304 Hooks &amp; Heavy Border Rope</li>
+          <li>Free Site Visit &amp; Quotation in 60 Mins (Across Chennai)</li>
+          <li>5+ Years Warranty | Same Day Installation</li>
+        </ul>
         <div style="display: flex; gap: 16px; margin-bottom: 32px;">
           <a href="tel:+919043717064" style="background-color: #16a34a; color: #ffffff; padding: 14px 28px; border-radius: 8px; font-weight: bold; text-decoration: none;">Call Now: +91 90437 17064</a>
           <a href="https://wa.me/919043717064" style="background-color: #25d366; color: #ffffff; padding: 14px 28px; border-radius: 8px; font-weight: bold; text-decoration: none;">WhatsApp Inspection</a>
