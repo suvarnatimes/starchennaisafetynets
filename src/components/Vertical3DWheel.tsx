@@ -39,6 +39,12 @@ const CAROUSEL_IMAGES: WheelItem[] = [
     url: '/hero/hero_staircase_invisible_grill.jpg',
     title: 'Staircase Invisible Grills',
     desc: 'Modern interior child safety barriers for open staircases & railing gaps.'
+  },
+  {
+    id: 6,
+    url: '/hero/hero_cloth_hanger.jpg',
+    title: 'Ceiling Cloth Hangers',
+    desc: 'Space-saving rust-free stainless steel pulley cloth drying hangers for balconies.'
   }
 ];
 
