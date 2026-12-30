@@ -38,14 +38,14 @@ export const servicesData: Record<string, ServiceData> = {
     primaryKeyword: 'balcony safety nets Chennai',
     shortDesc: 'Protect your balcony spaces from dangerous intrusions and accidental falls with our premium, high-strength safety nets.',
     introSummary: 'Star Safety Enterprises provides certified balcony safety nets in Chennai to childproof balconies and prevent accidental falls in high-rise apartments, securing homes with 100% weather-resistant netting.',
-    heroImage: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954795/starchennaisafetynets/balcony_safety_1.jpg',
+    heroImage: '/services/balcony-safety-nets/1.jpg',
     imageAlt1: 'Balcony safety net installation on high-rise Chennai apartment balcony',
     imageAlt2: 'Childproof Garware nylon balcony safety net installed in Chennai home',
     imageAlt3: 'Transparent UV-stabilized balcony net with stainless steel corner anchors',
     galleryImages: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954795/starchennaisafetynets/balcony_safety_1.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954797/starchennaisafetynets/balcony_safety_2.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954798/starchennaisafetynets/balcony_safety_3.jpg'
+      '/services/balcony-safety-nets/1.jpg',
+      '/services/balcony-safety-nets/2.jpg',
+      '/services/balcony-safety-nets/3.jpg'
     ],
     materialsSpec: '100% Virgin High-Density Polyethylene (HDPE) & Premium Nylon with Garware-grade UV stabilization and 1.0mm to 2.5mm twine thickness.',
     warranty: '7 Years Manufacturer & Installation Warranty with 1 Year of Free Servicing',
@@ -92,13 +92,14 @@ export const servicesData: Record<string, ServiceData> = {
     primaryKeyword: 'pigeon nets Chennai',
     shortDesc: 'Stop pigeon nesting, mess, and airborne health risks on your balconies and windows with our heavy-duty netting.',
     introSummary: 'Star Safety Enterprises offers non-harmful, durable pigeon nets in Chennai to keep birds from nesting on balconies, AC ledges, and window sills without harming wildlife.',
-    heroImage: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954795/starchennaisafetynets/balcony_safety_1.jpg',
+    heroImage: '/services/pigeon-safety-nets/1.jpg',
     imageAlt1: 'Pigeon net installation on Chennai apartment balcony',
     imageAlt2: 'Transparent anti pigeon netting installed near AC compressor outdoor unit',
     imageAlt3: 'High density pigeon net mesh protecting window ledges in Chennai',
     galleryImages: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954795/starchennaisafetynets/balcony_safety_1.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954797/starchennaisafetynets/balcony_safety_2.jpg'
+      '/services/pigeon-safety-nets/1.jpg',
+      '/services/pigeon-safety-nets/2.jpg',
+      '/services/pigeon-safety-nets/3.jpg'
     ],
     materialsSpec: 'UV-stabilized High-Density Polyethylene (HDPE) mesh with 25mm to 40mm square grid, non-water absorbent, and chemically inert.',
     warranty: '5 Years Replacement Warranty on Mesh & Fasteners',
@@ -145,12 +146,14 @@ export const servicesData: Record<string, ServiceData> = {
     primaryKeyword: 'anti bird nets Chennai',
     shortDesc: 'Comprehensive bird protection netting for residential, commercial, and agricultural spaces across Chennai.',
     introSummary: 'Star Safety Enterprises delivers versatile anti bird nets in Chennai to shield buildings, warehouses, gardens, and windows from bird intrusion and droppings.',
-    heroImage: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954797/starchennaisafetynets/balcony_safety_2.jpg',
+    heroImage: '/services/pigeon-safety-nets/1.jpg',
     imageAlt1: 'Anti bird netting protecting building courtyard shaft in Chennai',
     imageAlt2: 'Commercial anti bird net installation for warehouse roof',
     imageAlt3: 'UV stabilized anti bird net mesh on residential window',
     galleryImages: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954797/starchennaisafetynets/balcony_safety_2.jpg'
+      '/services/pigeon-safety-nets/1.jpg',
+      '/services/pigeon-safety-nets/2.jpg',
+      '/services/pigeon-safety-nets/3.jpg'
     ],
     materialsSpec: 'Garware-grade high-tensile HDPE monofilament netting with anti-UV coating and 15mm-40mm mesh openings.',
     warranty: '5 Years Warranty against UV damage and manufacturing defects',
@@ -196,12 +199,14 @@ export const servicesData: Record<string, ServiceData> = {
     primaryKeyword: 'bird spikes Chennai',
     shortDesc: 'Prevent pigeons and large birds from perching on window sills, parapet walls, and AC ledges with durable anti-bird spikes.',
     introSummary: 'Star Safety Enterprises installs SS 304 grade and polycarbonate bird spikes in Chennai to provide humane, physical perching deterrence for narrow ledges and pipe lines.',
-    heroImage: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954788/starchennaisafetynets/invisible_grill_balcony_1.jpg',
+    heroImage: '/services/bird-spikes/1.jpg',
     imageAlt1: 'Stainless steel anti bird spikes installed on window sill ledge in Chennai',
     imageAlt2: 'Polycarbonate bird spike strips installed on outdoor AC compressor unit',
     imageAlt3: 'Pigeon protection spikes on parapet wall in Chennai apartment',
     galleryImages: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954788/starchennaisafetynets/invisible_grill_balcony_1.jpg'
+      '/services/bird-spikes/1.jpg',
+      '/services/bird-spikes/2.jpg',
+      '/services/bird-spikes/3.jpg'
     ],
     materialsSpec: 'SS 304 Grade Stainless Steel Wires mounted on UV-stabilized Polycarbonate Base strips (100% rust-proof and weatherproof).',
     warranty: '5 Years Product & Adhesion Warranty',
@@ -247,13 +252,14 @@ export const servicesData: Record<string, ServiceData> = {
     primaryKeyword: 'children safety nets Chennai',
     shortDesc: 'Childproof your high-rise balcony, windows, and open staircases to protect toddlers from accidental falls.',
     introSummary: 'Star Safety Enterprises provides extra-strong children safety nets in Chennai to create a secure environment for infants and toddlers in multi-story apartments and homes.',
-    heroImage: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954795/starchennaisafetynets/balcony_safety_1.jpg',
+    heroImage: '/services/child-proof-nets/1.jpg',
     imageAlt1: 'Children safety net installed on apartment balcony in Chennai',
     imageAlt2: 'Childproof window net protection in high rise Chennai flat',
     imageAlt3: 'High tensile strength safety net keeping toddlers safe on terrace',
     galleryImages: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954795/starchennaisafetynets/balcony_safety_1.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954798/starchennaisafetynets/balcony_safety_3.jpg'
+      '/services/child-proof-nets/1.jpg',
+      '/services/child-proof-nets/2.jpg',
+      '/services/child-proof-nets/3.jpg'
     ],
     materialsSpec: 'Double-knotted Garware Virgin HDPE or Multi-strand Nylon with 180kg+ impact load resistance.',
     warranty: '7 Years Replacement Warranty',
@@ -299,12 +305,14 @@ export const servicesData: Record<string, ServiceData> = {
     primaryKeyword: 'staircase safety nets Chennai',
     shortDesc: 'Prevent accidental fall injuries on duplex open staircases, atrium voids, and multi-level railings.',
     introSummary: 'Star Safety Enterprises fits custom staircase safety nets in Chennai to close dangerous gaps in duplex house staircases, school stairwells, and commercial atriums.',
-    heroImage: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954797/starchennaisafetynets/balcony_safety_2.jpg',
+    heroImage: '/services/staircase-protection/1.jpg',
     imageAlt1: 'Staircase safety net installation in duplex villa in Chennai',
     imageAlt2: 'Safety net closing open stairwell gap in Chennai apartment',
     imageAlt3: 'Taut indoor staircase safety mesh protecting children and elderly',
     galleryImages: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954797/starchennaisafetynets/balcony_safety_2.jpg'
+      '/services/staircase-protection/1.jpg',
+      '/services/staircase-protection/2.jpg',
+      '/services/staircase-protection/3.jpg'
     ],
     materialsSpec: 'High-strength Nylon or Transparent Co-polymer mesh with custom border rope edging.',
     warranty: '5 Years Installation Warranty',
@@ -350,12 +358,14 @@ export const servicesData: Record<string, ServiceData> = {
     primaryKeyword: 'swimming pool safety nets Chennai',
     shortDesc: 'Drowning-prevention pool safety netting engineered to support child weight and keep debris out of pools.',
     introSummary: 'Star Safety Enterprises supplies swimming pool safety nets in Chennai to protect children, pets, and non-swimmers from accidental drowning in private villas, resorts, and apartment pools.',
-    heroImage: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954798/starchennaisafetynets/balcony_safety_3.jpg',
+    heroImage: '/services/terrace-cover-nets/1.jpg',
     imageAlt1: 'Swimming pool safety net stretched taut over residential pool in Chennai',
     imageAlt2: 'Child drowning prevention pool cover net with CTS central tension system',
     imageAlt3: 'UV resistant pool safety net installed at villa in ECR OMR Chennai',
     galleryImages: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954798/starchennaisafetynets/balcony_safety_3.jpg'
+      '/services/terrace-cover-nets/1.jpg',
+      '/services/terrace-cover-nets/2.jpg',
+      '/services/terrace-cover-nets/3.jpg'
     ],
     materialsSpec: 'Heavy-duty 4mm braid UV-stabilized Polyethylene mesh with 100mm grid, central tensioning system, and brass flush anchors.',
     warranty: '5 Years Warranty against chlorine & UV degradation',
@@ -401,12 +411,14 @@ export const servicesData: Record<string, ServiceData> = {
     primaryKeyword: 'car parking safety nets Chennai',
     shortDesc: 'Shield parked cars and vehicles from falling plaster debris, tree branches, coconuts, and bird droppings.',
     introSummary: 'Star Safety Enterprises installs heavy-duty car parking safety nets in Chennai for residential apartments, open parking slots, and commercial basements to protect vehicles from overhead damage.',
-    heroImage: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954795/starchennaisafetynets/balcony_safety_1.jpg',
+    heroImage: '/services/car-parking-safety-nets/1.jpg',
     imageAlt1: 'Car parking safety net installed over apartment parking slot in Chennai',
     imageAlt2: 'Heavy duty overhead parking net protecting cars from falling debris',
     imageAlt3: 'UV proof car shade safety net installed in open driveway',
     galleryImages: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954795/starchennaisafetynets/balcony_safety_1.jpg'
+      '/services/car-parking-safety-nets/1.jpg',
+      '/services/car-parking-safety-nets/2.jpg',
+      '/services/car-parking-safety-nets/3.jpg'
     ],
     materialsSpec: 'Heavy-gauge UV-stabilized HDPE netting reinforced with perimeter wire rope and steel turnbuckles.',
     warranty: '5 Years Structural Warranty',
@@ -452,12 +464,14 @@ export const servicesData: Record<string, ServiceData> = {
     primaryKeyword: 'coconut tree safety nets Chennai',
     shortDesc: 'High-impact catchment nets installed beneath coconut palms to catch falling coconuts and heavy fronds safely.',
     introSummary: 'Star Safety Enterprises fits specialized coconut tree safety nets in Chennai to protect pedestrians, vehicles, and house roofs from heavy falling coconuts.',
-    heroImage: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954797/starchennaisafetynets/balcony_safety_2.jpg',
+    heroImage: '/services/terrace-cover-nets/1.jpg',
     imageAlt1: 'Coconut tree safety catch net installed under palm trees in Chennai',
     imageAlt2: 'Heavy impact net catching falling coconuts above residential driveway',
     imageAlt3: 'Sloped coconut safety net funnelling fallen fruits safely',
     galleryImages: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954797/starchennaisafetynets/balcony_safety_2.jpg'
+      '/services/terrace-cover-nets/1.jpg',
+      '/services/terrace-cover-nets/2.jpg',
+      '/services/terrace-cover-nets/3.jpg'
     ],
     materialsSpec: 'Ultra-heavy-duty 2.5mm braid UV-coated Nylon / HDPE mesh with sloped tensioning cables.',
     warranty: '5 Years High-Impact Warranty',
@@ -503,12 +517,14 @@ export const servicesData: Record<string, ServiceData> = {
     primaryKeyword: 'monkey safety nets Chennai',
     shortDesc: 'Heavy-duty, bite-resistant mesh designed specifically to block wild monkey troops from entering balconies and homes.',
     introSummary: 'Star Safety Enterprises provides bite-proof monkey safety nets in Chennai to defend residential balconies, terraces, and windows against aggressive monkey troops.',
-    heroImage: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783999741/starchennaisafetynets/monkey_safety_net_1.jpg',
+    heroImage: '/services/pets-safety-nets/1.jpg',
     imageAlt1: 'Heavy duty monkey safety net installed on Chennai apartment balcony',
     imageAlt2: 'Bite proof monkey prevention netting mesh installed on open terrace',
     imageAlt3: 'Thick gauge HDPE monkey barrier netting securing residential window',
     galleryImages: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783999741/starchennaisafetynets/monkey_safety_net_1.jpg'
+      '/services/pets-safety-nets/1.jpg',
+      '/services/pets-safety-nets/2.jpg',
+      '/services/pets-safety-nets/3.jpg'
     ],
     materialsSpec: 'Extra-thick 2.5mm to 3.0mm UV-stabilized HDPE mesh with reinforced knotting, bite-proof construction, and SS frame support.',
     warranty: '5 Years High-Strength Replacement Warranty',
@@ -554,12 +570,14 @@ export const servicesData: Record<string, ServiceData> = {
     primaryKeyword: 'construction safety nets Chennai',
     shortDesc: 'Industrial-grade fall arrest and debris catchment netting for building construction, high-rise sites, and renovation projects.',
     introSummary: 'Star Safety Enterprises supplies IS-standard construction safety nets in Chennai for building contractors, site managers, and real estate developers to ensure worker safety and debris containment.',
-    heroImage: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954795/starchennaisafetynets/balcony_safety_1.jpg',
+    heroImage: '/services/apartment-shaft-cover-nets/1.jpg',
     imageAlt1: 'Construction safety net installed around high rise building project in Chennai',
     imageAlt2: 'Heavy duty worker fall arrest safety net on construction scaffolding',
     imageAlt3: 'Debris containment mesh net surrounding building under construction in OMR',
     galleryImages: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954795/starchennaisafetynets/balcony_safety_1.jpg'
+      '/services/apartment-shaft-cover-nets/1.jpg',
+      '/services/apartment-shaft-cover-nets/2.jpg',
+      '/services/apartment-shaft-cover-nets/3.jpg'
     ],
     materialsSpec: 'IS 5175 compliant High-Tensile Polypropylene (PP) / HDPE braided rope netting with 12mm border rope and double overlay debris lining.',
     warranty: 'Project-based Certified Load Warranty',
@@ -605,12 +623,14 @@ export const servicesData: Record<string, ServiceData> = {
     primaryKeyword: 'duct area safety nets Chennai',
     shortDesc: 'Seal vertical building utility ducts, ventilation shafts, and plumbing areas against pigeon nesting and foul odors.',
     introSummary: 'Star Safety Enterprises installs professional duct area safety nets in Chennai to close open utility shafts in apartment complexes, stopping bird nesting and pest entry.',
-    heroImage: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954797/starchennaisafetynets/balcony_safety_2.jpg',
+    heroImage: '/services/apartment-shaft-cover-nets/1.jpg',
     imageAlt1: 'Duct area safety net covering central utility shaft in Chennai apartment',
     imageAlt2: 'Pigeon proof duct shaft netting installed in high rise residential complex',
     imageAlt3: 'Ventilation shaft bird protection net installation in Chennai',
     galleryImages: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954797/starchennaisafetynets/balcony_safety_2.jpg'
+      '/services/apartment-shaft-cover-nets/1.jpg',
+      '/services/apartment-shaft-cover-nets/2.jpg',
+      '/services/apartment-shaft-cover-nets/3.jpg'
     ],
     materialsSpec: 'UV-resistant 100% Virgin HDPE mesh with 30mm-40mm grid size and stainless steel corner anchor supports.',
     warranty: '5 Years Replacement Warranty',
@@ -656,12 +676,14 @@ export const servicesData: Record<string, ServiceData> = {
     primaryKeyword: 'cricket practice nets Chennai',
     shortDesc: 'Custom-built cricket net enclosures for residential rooftops, private backyards, schools, and professional sports academies.',
     introSummary: 'Star Safety Enterprises installs custom cricket practice nets in Chennai for sports enthusiasts, coaching academies, and rooftop setups with high-density ball-containment netting.',
-    heroImage: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954798/starchennaisafetynets/balcony_safety_3.jpg',
+    heroImage: '/services/sports-nets/1.jpg',
     imageAlt1: 'Rooftop cricket practice net installation in Chennai',
     imageAlt2: 'Outdoor cricket pitch net enclosure for sports academy in Chennai',
     imageAlt3: 'High density ball stop netting for cricket practice pitch',
     galleryImages: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954798/starchennaisafetynets/balcony_safety_3.jpg'
+      '/services/sports-nets/1.jpg',
+      '/services/sports-nets/2.jpg',
+      '/services/sports-nets/3.jpg'
     ],
     materialsSpec: 'Heavy-duty 2.0mm to 2.5mm thick Nylon / Polypropylene mesh with 45mm square grid, border rope, and galvanized steel pipe frame.',
     warranty: '5 Years High-Impact Warranty',
@@ -707,12 +729,14 @@ export const servicesData: Record<string, ServiceData> = {
     primaryKeyword: 'sports nets installation Chennai',
     shortDesc: 'Comprehensive perimeter netting solutions for football turfs, badminton courts, tennis arenas, and multi-sport facilities.',
     introSummary: 'Star Safety Enterprises provides commercial sports nets installation in Chennai for commercial turf grounds, schools, colleges, and sports arenas across Tamil Nadu.',
-    heroImage: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954795/starchennaisafetynets/balcony_safety_1.jpg',
+    heroImage: '/services/sports-nets/1.jpg',
     imageAlt1: 'Football turf perimeter sports net installation in Chennai',
     imageAlt2: 'Badminton court and multi sport netting enclosure in Chennai',
     imageAlt3: 'High tension sports ground surround netting system',
     galleryImages: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954795/starchennaisafetynets/balcony_safety_1.jpg'
+      '/services/sports-nets/1.jpg',
+      '/services/sports-nets/2.jpg',
+      '/services/sports-nets/3.jpg'
     ],
     materialsSpec: 'UV-coated HDPE / Nylon mesh ranging from 15mm (golf) to 45mm (football), with steel cable support grid.',
     warranty: '5 Years Commercial Warranty',

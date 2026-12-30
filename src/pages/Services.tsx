@@ -29,7 +29,7 @@ const serviceDetails: ServiceDetail[] = [
     id: 'balcony-safety-nets',
     title: 'Balcony Safety Nets (பால்கனி பாதுகாப்பு வலைகள்)',
     icon: Shield,
-    image: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954795/starchennaisafetynets/balcony_safety_1.jpg',
+    image: '/services/balcony-safety-nets/1.jpg',
     desc: 'Protect your balcony spaces from dangerous intrusions and accidental falls with our premium, high-strength safety nets.',
     longDesc: 'Protect your balconies from dangerous intrusions, keeping children, pets, monkeys, and birds completely safe. Our premium, high-strength safety nets are professionally installed by a trusted, reliable local company to blend seamlessly with your home\'s exterior, ensuring complete peace of mind.',
     benefits: [
@@ -45,9 +45,9 @@ const serviceDetails: ServiceDetail[] = [
       'Warranty & Support: 6 to 7 Years Warranty with 1 Year of Free Servicing'
     ],
     gallery: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954795/starchennaisafetynets/balcony_safety_1.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954797/starchennaisafetynets/balcony_safety_2.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954798/starchennaisafetynets/balcony_safety_3.jpg'
+      '/services/balcony-safety-nets/1.jpg',
+      '/services/balcony-safety-nets/2.jpg',
+      '/services/balcony-safety-nets/3.jpg'
     ],
     faqs: [
       { q: 'Will the net block my balcony view?', a: 'No, our transparent and light-colored co-polymer nets maintain 98% of natural light and ventilation.' },
@@ -58,7 +58,7 @@ const serviceDetails: ServiceDetail[] = [
     id: 'invisible-grills',
     title: 'Invisible Grills (மறைமுக கம்பி வேலிகள்)',
     icon: Eye,
-    image: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954788/starchennaisafetynets/invisible_grill_balcony_1.jpg',
+    image: '/services/invisible-safety-grills/1.jpg',
     desc: 'Modern safety solution that secures balconies and windows with high-tensile steel cables without blocking your panoramic view.',
     longDesc: 'Upgrade to a modern safety solution that secures balconies and windows without blocking the view. These sleek, premium grills enhance the structural beauty of the balcony and are virtually unnoticeable from a distance, acting as a robust barrier preventing children from falling and keeping monkeys out.',
     benefits: [
@@ -74,9 +74,9 @@ const serviceDetails: ServiceDetail[] = [
       'Warranty & Support: Highly durable structure, lasting comfortably for 10 to 12 Years'
     ],
     gallery: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954788/starchennaisafetynets/invisible_grill_balcony_1.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954790/starchennaisafetynets/invisible_grill_balcony_2.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954793/starchennaisafetynets/invisible_grill_balcony_3.jpg'
+      '/services/invisible-safety-grills/1.jpg',
+      '/services/invisible-safety-grills/2.jpg',
+      '/services/invisible-safety-grills/3.jpg'
     ],
     faqs: [
       { q: 'Are invisible grills safe for active children?', a: 'Yes. They are built from high-tensile stainless steel wire cables and can withstand significant pressure, making them highly secure.' },
@@ -87,7 +87,7 @@ const serviceDetails: ServiceDetail[] = [
     id: 'monkey-safety-nets',
     title: 'Monkey Safety Nets (குரங்கு பாதுகாப்பு வலைகள்)',
     icon: ShieldCheck,
-    image: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783999741/starchennaisafetynets/monkey_safety_net_1.jpg',
+    image: '/services/pets-safety-nets/1.jpg',
     desc: 'Heavy-duty bite-resistant nets designed specifically to prevent monkey intrusions into your residential premises.',
     longDesc: 'Keep aggressive and intrusive monkeys at bay with our heavy-duty monkey safety nets. Designed specifically to resist monkey intrusions into homes, these high-tensile nets ensure complete peace of mind and protection for balconies, windows, and open duct areas.',
     benefits: [
@@ -103,9 +103,9 @@ const serviceDetails: ServiceDetail[] = [
       'Warranty & Support: 6 Months Warranty backed by 1 Year of Free Servicing'
     ],
     gallery: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783999741/starchennaisafetynets/monkey_safety_net_1.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783999743/starchennaisafetynets/monkey_safety_net_2.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783999744/starchennaisafetynets/monkey_safety_net_3.jpg'
+      '/services/pets-safety-nets/1.jpg',
+      '/services/pets-safety-nets/2.jpg',
+      '/services/pets-safety-nets/3.jpg'
     ],
     faqs: [
       { q: 'Can monkeys climb or tear these safety nets?', a: 'Our nets are manufactured from heavy-duty, multi-ply co-polymer fibers designed to resist biting, tearing, and heavy pulling.' },
@@ -116,7 +116,7 @@ const serviceDetails: ServiceDetail[] = [
     id: 'sports-nets',
     title: 'Sports Nets (Cricket, Football, Basketball, Tennis) (விளையாட்டு வலைகள்)',
     icon: Award,
-    image: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954849/starchennaisafetynets/cricket_practice_net_1.jpg',
+    image: '/services/sports-nets/1.jpg',
     desc: 'Specialized heavy boundary nets tailored for sports enclosures, practicing pitches, and stadium courts.',
     longDesc: 'Enclose your athletic spaces with specialized heavy nets tailored for sports enclosures. Built to withstand heavy impact, these premium nets are designed for professional and residential setups, ensuring safety and containment for all active play.',
     benefits: [
@@ -132,9 +132,9 @@ const serviceDetails: ServiceDetail[] = [
       'Warranty & Support: Prompt installation by professionals, Free Home Delivery available, with affordable fixing and setup charges'
     ],
     gallery: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954849/starchennaisafetynets/cricket_practice_net_1.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954851/starchennaisafetynets/cricket_practice_net_2.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954854/starchennaisafetynets/cricket_practice_net_3.jpg'
+      '/services/sports-nets/1.jpg',
+      '/services/sports-nets/2.jpg',
+      '/services/sports-nets/3.jpg'
     ],
     faqs: [
       { q: 'Do you provide nets in different colors?', a: 'Yes, we supply sports nets in Green, Black, and White configurations to match your site layout.' },
@@ -145,7 +145,7 @@ const serviceDetails: ServiceDetail[] = [
     id: 'bird-pigeon-safety-nets',
     title: 'Bird / Pigeon Safety Nets (பறவை / புறா பாதுகாப்பு வலைகள்)',
     icon: Sparkles,
-    image: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954800/starchennaisafetynets/bird_protection_1.jpg',
+    image: '/services/pigeon-safety-nets/1.jpg',
     desc: 'Humane bird deterrent netting that prevents pigeon infestations and maintains absolute hygiene in balconies.',
     longDesc: 'Maintain absolute hygiene and safety in your home premises by preventing disease-spreading birds like pigeons from entering. Our premium nets offer a durable, humane barrier that keeps balconies, AC ledges, and plumbing ducts clean and sanitized.',
     benefits: [
@@ -161,9 +161,9 @@ const serviceDetails: ServiceDetail[] = [
       'Warranty & Support: Economical, budget-friendly rates with long-lasting structural durability'
     ],
     gallery: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954800/starchennaisafetynets/bird_protection_1.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954802/starchennaisafetynets/bird_protection_2.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954805/starchennaisafetynets/bird_protection_3.jpg'
+      '/services/pigeon-safety-nets/1.jpg',
+      '/services/pigeon-safety-nets/2.jpg',
+      '/services/pigeon-safety-nets/3.jpg'
     ],
     faqs: [
       { q: 'Will the nets harm the pigeons?', a: 'No, our nets act as a gentle physical barrier that keeps pigeons away without trapping or hurting them.' },
@@ -174,7 +174,7 @@ const serviceDetails: ServiceDetail[] = [
     id: 'coconut-safety-nets',
     title: 'Coconut Safety Nets (தென்னை மர பாதுகாப்பு வலைகள்)',
     icon: Clipboard,
-    image: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954833/starchennaisafetynets/coconut_safety_1.jpg',
+    image: '/services/terrace-cover-nets/1.jpg',
     desc: 'Heavy-duty overhead safety netting designed to catch falling coconuts, protecting pedestrians and cars.',
     longDesc: 'Ensure pedestrian and property safety with our heavy-duty overhead safety nets designed to catch falling coconuts or large fruits. These robust nets protect children, passersby, and parked vehicles from severe impact and damages.',
     benefits: [
@@ -190,9 +190,9 @@ const serviceDetails: ServiceDetail[] = [
       'Warranty & Support: High-strength anchoring with premium weather-resistant performance'
     ],
     gallery: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954833/starchennaisafetynets/coconut_safety_1.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954836/starchennaisafetynets/coconut_safety_2.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954838/starchennaisafetynets/coconut_safety_3.jpg'
+      '/services/terrace-cover-nets/1.jpg',
+      '/services/terrace-cover-nets/2.jpg',
+      '/services/terrace-cover-nets/3.jpg'
     ],
     faqs: [
       { q: 'How many falling coconuts can the net hold?', a: 'Our double-net configurations are designed to safely catch and retain multiple falling coconuts before clearing is required.' },
@@ -203,7 +203,7 @@ const serviceDetails: ServiceDetail[] = [
     id: 'window-safety-nets',
     title: 'Window Safety Nets (ஜன்னல் பாதுகாப்பு வலைகள்)',
     icon: Layers,
-    image: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954917/starchennaisafetynets/invisible_grill_window_1.jpg',
+    image: '/services/invisible-safety-grills/1.jpg',
     desc: 'Compact, small-gap window safety nets that keep pests and geckos out while keeping fresh air flowing.',
     longDesc: 'Block geckos, lizards, and flying insects from creeping inside your home with our compact window safety nets. Enjoy fresh air and natural window ventilation day and night without worrying about unwanted crawling pests.',
     benefits: [
@@ -219,9 +219,9 @@ const serviceDetails: ServiceDetail[] = [
       'Warranty & Support: Lasts securely for 4 to 5 Years, supported by 1 Year of Free Servicing'
     ],
     gallery: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954917/starchennaisafetynets/invisible_grill_window_1.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954920/starchennaisafetynets/invisible_grill_window_2.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954923/starchennaisafetynets/invisible_grill_window_3.jpg'
+      '/services/invisible-safety-grills/1.jpg',
+      '/services/invisible-safety-grills/2.jpg',
+      '/services/invisible-safety-grills/3.jpg'
     ],
     faqs: [
       { q: 'Will these nets block the window breeze?', a: 'No, the 25mm mesh gaps allow maximum airflow and ventilation while keeping pests out.' },
@@ -232,7 +232,7 @@ const serviceDetails: ServiceDetail[] = [
     id: 'terrace-safety-nets',
     title: 'Terrace Safety Nets (மொட்டை மாடி பாதுகாப்பு வலைகள்)',
     icon: ShieldCheck,
-    image: 'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954912/starchennaisafetynets/invisible_grill_terrace_1.jpg',
+    image: '/services/terrace-cover-nets/1.jpg',
     desc: 'Wide-area terrace netting designed to enclose rooftop gardens, keeping pests, snakes, and stray animals out.',
     longDesc: 'Secure your rooftop or open terrace with wide-area open terrace netting that encloses gardens or open house roofs. Keep dangerous stray animals, snakes, and crawling pests completely out of your property while preventing height hazards.',
     benefits: [
@@ -248,9 +248,9 @@ const serviceDetails: ServiceDetail[] = [
       'Warranty & Support: Highly durable structure with long-term weather-proof warranty protection'
     ],
     gallery: [
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954912/starchennaisafetynets/invisible_grill_terrace_1.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954914/starchennaisafetynets/invisible_grill_terrace_2.jpg',
-      'https://res.cloudinary.com/dovm8ucqv/image/upload/v1783954916/starchennaisafetynets/invisible_grill_terrace_3.jpg'
+      '/services/terrace-cover-nets/1.jpg',
+      '/services/terrace-cover-nets/2.jpg',
+      '/services/terrace-cover-nets/3.jpg'
     ],
     faqs: [
       { q: 'Is it strong enough to resist heavy winds on rooftops?', a: 'Yes. The co-polymer HDPE wire mesh is UV-stabilized and calibrated to withstand strong rooftop winds without tearing.' },
